@@ -1,0 +1,1352 @@
+/* ====== Cosmetics CARDS SECTION ====== */
+.Cosmetics-cards-section {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: linear-gradient(120deg, #1a1a1a15 20%, #e62429 100%), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  z-index: 1;
+  overflow-x: hidden;
+  box-shadow: 0 0 32px 0 #e62429cc, 0 0 0 8px #e6242922;
+}
+.Cosmetics-cards-section .container {
+  position: relative;
+  z-index: 2;
+}
+.Cosmetics-cards-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 2.7rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #e62429, 0 1px 0 #000;
+  border-left: 8px solid #e62429;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: spiderverseTitlePop 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.Cosmetics-cards-desc {
+  color: #bfc9ff;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+.Cosmetics-cards-frame {
+  background: rgba(10, 10, 10, 0.92);
+  border: 3px solid #e62429;
+  border-radius: 2rem;
+  box-shadow: 0 0 32px 0 #e62429cc, 0 0 0 8px #0008;
+  margin: 0 auto 2rem auto;
+  max-width: 1200px;
+  padding: 2.5rem 1.5rem 2rem 1.5rem;
+}
+.Cosmetics-cards-section .card-custom {
+  border-radius: 1.5rem;
+}
+.Cosmetics-cards-section .card-custom:hover {
+  transform: scale(1.04) translateY(-8px) rotate(-1deg);
+  box-shadow: 0 0 32px #e62429, 0 0 0 8px #0008;
+  border-color: #fff;
+}
+.Cosmetics-cards-section .card-title {
+  color: #e62429;
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #000;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+.Cosmetics-cards-section .card-custom:hover .card-title {
+  color: #fff;
+  text-shadow: 0 2px 8px #e62429cc;
+}
+.Cosmetics-cards-section .btn-danger {
+  background: linear-gradient(90deg, #e62429 60%, #111 100%);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 30px;
+  letter-spacing: 1px;
+  transition: background 0.2s, color 0.2s;
+}
+.Cosmetics-cards-section .btn-danger:hover {
+  background: linear-gradient(90deg, #111 60%, #e62429 100%);
+  color: #fff;
+}
+/* Ajuste para overlay y animación igual que spiderverse */
+.Cosmetics-cards-section .spiderverse-bg-card {
+  background-size: cover !important;
+  background-position: center !important;
+  position: relative;
+  min-height: 370px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.Cosmetics-cards-section .spiderverse-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.68) 60%, rgba(230,36,41,0.18) 100%);
+  z-index: 1;
+}
+.Cosmetics-cards-section .card-body {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  background: none;
+  padding-bottom: 1.5rem;
+}
+.Cosmetics-cards-section .card-title,
+.Cosmetics-cards-section .card-text {
+  color: #fff;
+  text-shadow: 0 2px 8px #000, 0 1px 0 #e62429;
+}
+.Cosmetics-cards-section .btn-danger {
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 8px #e62429cc;
+}
+/* ====== Personajes CARDS BACKGROUND IMAGE ====== */
+.characters-bg-card {
+  background-size: cover !important;
+  background-position: center !important;
+  position: relative;
+  min-height: 370px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.characters-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.68) 60%, rgba(230,36,41,0.18) 100%);
+  z-index: 1;
+}
+.characters-bg-card .card-body {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  background: none;
+  padding-bottom: 1.5rem;
+  text-align: center;
+}
+/* Color de título igual al borde de cada personaje */
+.characters-bg-card[data-character="spiderman"] .card-title { color: #e62429; }
+.characters-bg-card[data-character="venom"] .card-title { color: #858585; }
+.characters-bg-card[data-character="Black Panther"] .card-title { color: #a20eb6; }
+.characters-bg-card[data-character="Emma"] .card-title { color: #45cde5; }
+.characters-bg-card[data-character="Loki"] .card-title { color: #8B8000; }
+.characters-bg-card[data-character="Jeff"] .card-title { color: #00BFFF; }
+.characters-bg-card[data-character="Black Widow"] .card-title { color: #bc1111; }
+.characters-bg-card[data-character="Moon Knight"] .card-title { color: #959595; }
+.characters-bg-card[data-character="Iron Man"] .card-title { color: #f01c00e7; }
+.characters-bg-card[data-character="Iron Fist"] .card-title { color: #FFD700; }
+.characters-bg-card[data-character="Capitan America"] .card-title { color: #fff; }
+.characters-bg-card[data-character="Hela"] .card-title { color: #008b5f; }
+/* Bordes personalizados por personaje */
+.characters-bg-card[data-character="spiderman"] {
+  border: 3px solid #e62429;
+  box-shadow: 0 0 24px #e62429cc;
+}
+.characters-bg-card[data-character="venom"] {
+  border: 3px solid #222;
+  box-shadow: 0 0 24px #222;
+}
+.characters-bg-card[data-character="Black Panther"] {
+  border: 3px solid #a20eb6;
+  box-shadow: 0 0 24px #a20eb6cc;
+}
+.characters-bg-card[data-character="Emma"] {
+  border: 3px solid #45cde5;
+  box-shadow: 0 0 24px #45cde5cc;
+}
+.characters-bg-card[data-character="Loki"] {
+  border: 3px solid #8B8000;
+  box-shadow: 0 0 24px #8B8000cc;
+}
+.characters-bg-card[data-character="Jeff"] {
+  border: 3px solid #00BFFF;
+  box-shadow: 0 0 24px #00BFFFcc;
+}
+.characters-bg-card[data-character="Black Widow"] {
+  border: 3px solid #bc1111;
+  box-shadow: 0 0 24px #bc1111cc;
+}
+.characters-bg-card[data-character="Moon Knight"] {
+  border: 3px solid #959595;
+  box-shadow: 0 0 24px #959595cc;
+}
+.characters-bg-card[data-character="Iron Man"] {
+  border: 3px solid #f01c00e7;
+  box-shadow: 0 0 24px #f01c00e7;
+}
+.characters-bg-card[data-character="Iron Fist"] {
+  border: 3px solid #FFD700;
+  box-shadow: 0 0 24px #FFD700cc;
+}
+.characters-bg-card[data-character="Capitan America"] {
+  border: 3px solid #fff;
+  box-shadow: 0 0 24px #fff;
+}
+.characters-bg-card[data-character="Hela"] {
+  border: 3px solid #008b5f;
+  box-shadow: 0 0 24px #008b5fcc;
+}
+
+.characters-bg-card .card-title,
+.characters-bg-card .card-text {
+  color: #fff;
+  text-shadow: 0 2px 8px #000, 0 1px 0 #FFD700;
+}
+.characters-bg-card .btn-danger {
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 8px #fdfdfdcc;
+}
+
+/* ====== Characters CARDS SECTION ====== */
+.characters-cards-section {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: url('https://wallpapers.com/images/hd/spiderman-4k-2021-1v7k1k7w6v1k1k7w.jpg') center/cover no-repeat;
+  z-index: 1;
+  overflow-x: hidden;
+  box-shadow: 0 0 32px 0 #FFD700, 0 0 0 8px #ffd9003c;
+}
+.characters-cards-section .container {
+  position: relative;
+  z-index: 2;
+}
+.characters-cards-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 2.7rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #FFD700, 0 1px 0 #000;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: charactersTitlePop 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+@keyframes charactersTitlePop {
+  0% { transform: scale(0.7) rotate(-8deg); opacity: 0; }
+  60% { transform: scale(1.1) rotate(2deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}
+.characters-cards-desc {
+  color: #bfc9ff;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+
+.characters-cards-section .card-custom:hover {
+  transform: scale(1.04) translateY(-8px) rotate(-1deg);
+  box-shadow: 0 0 32px #FFD700, 0 0 0 8px #0008;
+  border-color: #fff;
+}
+.characters-cards-section .card-title {
+  color: #303040;
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #000;
+}
+.characters-cards-section .card-custom:hover .card-title {
+  color: #fff;
+  text-shadow: 0 2px 8px #F2AC29;
+}
+.characters-cards-section .btn-danger {
+  background: linear-gradient(90deg, #303040 60%, #111 100%);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 30px;
+  letter-spacing: 1px;
+  transition: background 0.2s, color 0.2s;
+}
+.characters-cards-section .btn-danger:hover {
+  background: linear-gradient(90deg, #111 60%, #303040 100%);
+  color: #fff;
+}
+/* ====== EXTRAS SECTION ====== */
+.extras-section {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: linear-gradient(120deg, #1a1a2e 80%, #2430e6 100%), url('https://wallpapers.com/images/hd/spiderman-4k-2021-1v7k1k7w6v1k1k7w.jpg') center/cover no-repeat;
+  z-index: 1;
+  overflow-x: hidden;
+}
+.extras-section .container {
+  position: relative;
+  z-index: 2;
+}
+.extras-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 3rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #e62429, 0 1px 0 #2430e6;
+  animation: extrasTitlePop 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+@keyframes extrasTitlePop {
+  0% { transform: scale(0.7) rotate(-8deg); opacity: 0; }
+  60% { transform: scale(1.1) rotate(2deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}
+.extras-desc {
+  color: #bfc9ff;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+.extras-frame {
+  background: rgba(20, 20, 40, 0.85);
+  border: 3px solid #e62429;
+  border-radius: 2rem;
+  box-shadow: 0 0 32px 0 #2430e6cc, 0 0 0 8px #e6242922;
+  margin: 0 auto;
+  max-width: 1100px;
+  min-height: 380px;
+  align-items: center;
+}
+
+.extras-carousel {
+
+  border-radius: 2rem;
+  background: #181828;
+}
+.extras-caption {
+  background: rgba(36, 48, 230, 0.7) !important;
+  border: 2px solid #e62429;
+  box-shadow: 0 0 8px #e62429cc;
+}
+.extras-section .carousel-control-prev-icon,
+.extras-section .carousel-control-next-icon {
+  filter: drop-shadow(0 0 6px #e62429) drop-shadow(0 0 2px #fff);
+}
+.extras-section .carousel-control-prev,
+.extras-section .carousel-control-next {
+  width: 8%;
+}
+.extras-section .carousel-control-prev:hover .carousel-control-prev-icon,
+.extras-section .carousel-control-next:hover .carousel-control-next-icon {
+  filter: drop-shadow(0 0 12px #fff) drop-shadow(0 0 8px #e62429);
+}
+/* About Section destacado */
+
+.about-section {
+  background: linear-gradient(120deg, rgba(60,10,20,0.82) 0%, rgba(15,20,60,0.82) 100%), url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2pidXFjMWZrZ3h3ejQ1eGVvNnJkcHp6a2JqNjRjaHh1ZjViY3o1NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2DNtOGyKt7ls9jvjYj/giphy.gif') center/cover no-repeat;
+  box-shadow: 0 8px 32px rgba(36,48,230,0.10), 0 2px 8px rgba(0,0,0,0.10);
+  margin-bottom: 3rem;
+  border-radius: 0;
+  position: relative;
+}
+
+.about-title {
+  font-family: 'Bebas Neue', Impact, 'Oswald', Arial, sans-serif;
+  font-size: 2.6rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px #D92344, 0 2px 8px #000, 0 0 2px #D92344;
+  border-left: 8px solid #D92344;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: fadeInLeft 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+.about-desc {
+  animation: fadeInUp 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+
+
+body {
+  background: linear-gradient(135deg, #000000 0%, #414345 100%);
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background: #f2d029d9 !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.navbar-brand img {
+  filter: drop-shadow(0 2px 6px #0008);
+}
+
+.nav-link {
+  position: relative;
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.2s;
+  overflow: hidden;
+  font-family: 'Bebas Neue', Impact, 'Oswald', Arial, sans-serif;
+  font-size: 1 rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px #FFD700, 0 2px 8px #000, 0 0 2px #FFD700;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: fadeInLeft 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #303040 !important;
+}
+
+.nav-link::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 0;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: width 0.3s cubic-bezier(.4,0,.2,1), left 0.3s cubic-bezier(.4,0,.2,1);
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 70%;
+  left: 50%;
+}
+
+.login-button {
+  background: #303040;
+  color: #F2D129 ;
+  border-radius: 25px;
+  padding: 8px 24px;
+  margin-left: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.login-button:hover {
+  background: #fff;
+  color: #191919;
+  
+}
+
+/* Hero Section */
+
+.hero-section {
+  background: linear-gradient(120deg, #303040 0%, #ffd900e3 100%), url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Z2V4bXI4Z3J0b3BvZTJraHRrMmR0aHZzM3pucHlqOXY1ZDR4anpqcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cmlRh71ec7HZPx0mlQ/giphy.gif') center/cover no-repeat;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(36,41,230,0.15), 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(30,30,30,0.82);
+  z-index: 1;
+}
+
+.hero-section .container, .hero-section .row {
+  position: relative;
+  z-index: 2;
+}
+
+.spiderverse-title {
+  font-family: 'Bebas Neue', Impact, 'Oswald', Arial, sans-serif;
+  font-size: 3.2rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px #FFD700, 0 2px 8px #000, 0 0 2px #FFD700;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: fadeInLeft 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+.spiderverse-desc {
+  animation: fadeInUp 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+.spiderverse-btn {
+  margin-top: 18px;
+  font-size: 1.1rem;
+  padding: 10px 32px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #2430e6 60%, #1c1cb7 100%);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  box-shadow: 0 2px 8px #2430e640;
+  transition: background 0.2s, transform 0.2s;
+  animation: fadeInUp 1.5s 0.2s cubic-bezier(.4,0,.2,1) backwards;
+}
+.spiderverse-btn:hover {
+  background: linear-gradient(90deg, #1c1cb7 60%, #2430e6 100%);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+.Cosmetics-title {
+  font-family: 'Bebas Neue', Impact, 'Oswald', Arial, sans-serif;
+  font-size: 3.2rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px #e62429, 0 2px 8px #000, 0 0 2px #e62429;
+  border-left: 8px solid #e62429;
+  padding-left: 18px;
+  margin-bottom: 18px;
+  animation: fadeInLeft 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.Cosmetics-desc {
+  animation: fadeInUp 1.2s cubic-bezier(.4,0,.2,1);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.Cosmetics-btn {
+  margin-top: 18px;
+  font-size: 1.1rem;
+  padding: 10px 32px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #e62429 60%, #b71c1c 100%);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  box-shadow: 0 2px 8px #e6242940;
+  transition: background 0.2s, transform 0.2s;
+  animation: fadeInUp 1.5s 0.2s cubic-bezier(.4,0,.2,1) backwards;
+}
+.Cosmetics-btn:hover {
+  background: linear-gradient(90deg, #b71c1c 60%, #e62429 100%);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+.hero-section2 .container {
+  position: relative;
+  z-index: 2;
+}
+/* Hero Section */
+
+.hero-section2 {
+  background: linear-gradient(120deg, rgba(230,36,41,0.7) 0%, rgba(30,30,30,0.95) 100%), url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Z2V4bXI4Z3J0b3BvZTJraHRrMmR0aHZzM3pucHlqOXY1ZDR4anpqcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cmlRh71ec7HZPx0mlQ/giphy.gif') center/cover no-repeat;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(230,36,41,0.15), 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.hero-section2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(30,30,30,0.82);
+  z-index: 1;
+}
+
+.hero-section2 .container, .hero-section2 .row {
+  position: relative;
+  z-index: 2;
+}
+/* Cards */
+.card-custom {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: background 0.4s cubic-bezier(.4,0,.2,1), color 0.4s cubic-bezier(.4,0,.2,1), transform 0.2s, box-shadow 0.2s;
+  border: none;
+  background: #232526;
+  color: #fff;
+}
+
+.card-custom:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(230,36,41,0.15), 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(.4,0,.2,1), filter 0.4s cubic-bezier(.4,0,.2,1);
+}
+/* Solo las cards y sus imágenes tienen transición visual */
+.card-custom:hover .card-img-top,
+.card-custom:focus .card-img-top {
+  transform: scale(1.06) rotate(-1deg);
+  filter: brightness(1.08) saturate(1.2);
+}
+
+.btn-danger {
+  border-radius: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background: #e62429;
+  border: none;
+  transition: background 0.2s;
+}
+
+.btn-danger:hover, .btn-danger:focus {
+  background: #b71c1c;
+}
+
+.btn-danger, .btn-primary, .login-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-danger::after,
+.btn-primary::after,
+.login-button::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  width: 0;
+  height: 3px;
+  background: #e62429;
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(.4,0,.2,1);
+  transform: translateX(-50%);
+}
+
+.btn-danger:hover::after,
+.btn-primary:hover::after,
+.login-button:hover::after {
+  width: 70%;
+}
+
+/* Carousel */
+.carousel-inner {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  aspect-ratio: 1/1;
+  max-height: 320px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  display: block;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(30,30,30,0.7);
+  color: #fff;
+  padding: 16px 10px 10px 10px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  text-align: left;
+}
+
+.carousel-caption-custom h5 {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.carousel-caption-custom p {
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #e62429;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Modals */
+
+.modal-content {
+  border-radius: 24px;
+  background: linear-gradient(120deg, rgba(36,41,230,0.85) 0%, rgba(230,36,41,0.85) 100%), #232526 url('https://wallpapers-clan.com/wp-content/uploads/2024/04/miles-morales-black-gif-preview-desktop-wallpaper.gif') center/cover no-repeat;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(36,41,230,0.18), 0 2px 8px rgba(230,36,41,0.18);
+  border: 2.5px solid #e62429;
+  animation: modalPopIn 0.7s cubic-bezier(.4,0,.2,1);
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-header {
+  border-bottom: 1.5px solid #e62429;
+  background: rgba(30,30,30,0.7);
+  border-top-left-radius: 22px;
+  border-top-right-radius: 22px;
+  box-shadow: 0 2px 8px #e6242940;
+}
+
+.modal-title {
+  color: #fff;
+  font-weight: bold;
+  font-family: 'Bebas Neue', Impact, 'Oswald', Arial, sans-serif;
+  font-size: 2rem;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 12px #e62429, 0 1px 4px #000;
+}
+
+.modal-body {
+  background: rgba(30,30,30,0.6);
+  border-bottom-left-radius: 22px;
+  border-bottom-right-radius: 22px;
+  box-shadow: 0 2px 8px #2430e640;
+}
+
+.modal-content img {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #e6242940, 0 1px 4px #0008;
+  margin-bottom: 1rem;
+  transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+}
+.modal-content img:hover {
+  transform: scale(1.04) rotate(-1deg);
+}
+
+.modal .btn-close {
+  background: none !important;
+  border: none;
+  border-radius: 0;
+  width: 2rem;
+  height: 2rem;
+  position: absolute;
+  top: 1.1rem;
+  right: 1.1rem;
+  margin: 0;
+  opacity: 1;
+  box-shadow: none;
+  z-index: 10;
+}
+.modal .btn-close::before, .modal .btn-close::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.3rem;
+  height: 3px;
+  background: #e62429;
+  border-radius: 2px;
+  transform-origin: center;
+  transition: background 0.2s;
+}
+.modal .btn-close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.modal .btn-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.modal .btn-close:hover::before, .modal .btn-close:hover::after {
+  background: #fff;
+}
+
+/* Contact Form */
+#contacto .card-custom {
+  background: #232526;
+  color: #fff;
+}
+
+.form-label {
+  color: #e62429;
+  font-weight: 500;
+}
+
+.form-control, textarea.form-control {
+  border-radius: 12px;
+  background: #333;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.form-control:focus {
+  border-color: #e62429;
+  box-shadow: 0 0 0 0.2rem rgba(230,36,41,0.15);
+}
+
+/* Offcanvas */
+.offcanvas {
+  background: #f2d029d9 ;
+  color: #fff;
+}
+
+.offcanvas .nav-link {
+  color: #fff ;
+}
+
+.offcanvas .nav-link:hover,
+.offcanvas .nav-link.active {
+  color: #e62429;
+}
+
+/* Carrusel de Cosmetics*/
+#CosmeticsCarousel .carousel-inner {
+  max-width: 350px;
+  margin: auto;
+  aspect-ratio: 3/4;
+}
+
+@media (max-width: 768px) {
+  #CosmeticsCarousel .carousel-inner {
+    max-width: 90vw;
+    aspect-ratio: 3/4;
+  }
+  #CosmeticsCarousel img {
+    height: 180px !important;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 180px;
+  }
+  .hero-section {
+    min-height: 40vh;
+  }
+  .carousel-inner, .carousel-item img {
+    height: 200px !important;
+    aspect-ratio: 1/1;
+  }
+  .carousel-caption-custom {
+    padding: 12px 6px 6px 6px;
+    font-size: 0.95rem;
+  }
+}
+/* MODALS DE PERSONAJES MARVEL RIVALS */
+.character-modal .modal-dialog {
+  max-width: 420px;
+}
+.character-modal-content {
+  position: relative;
+  background: rgba(20, 20, 30, 0.97);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 0 32px 0 #FFD70055, 0 0 0 8px #FFD70022;
+  animation: modalPopIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+  padding: 0;
+}
+.character-modal-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: 1.5rem;
+  pointer-events: none;
+  background: var(--modal-gradient, linear-gradient(135deg, #FFD700, #fff));
+  border: 5px solid transparent;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  box-shadow: 0 0 32px 0 var(--modal-glow, #FFD70055);
+  transition: box-shadow 0.4s;
+}
+.character-modal-content[data-character="spiderman"] {
+  --modal-gradient: linear-gradient(135deg, #e62429, #FFD700);
+  --modal-glow: #e62429cc;
+}
+.character-modal-content[data-character="venom"] {
+  --modal-gradient: linear-gradient(135deg, #858585, #FFD700);
+  --modal-glow: #222cc;
+}
+.character-modal-content[data-character="Black Panther"] {
+  --modal-gradient: linear-gradient(135deg, #a20eb6, #FFD700);
+  --modal-glow: #a20eb6cc;
+}
+.character-modal-content[data-character="Emma"] {
+  --modal-gradient: linear-gradient(135deg, #45cde5, #FFD700);
+  --modal-glow: #45cde5cc;
+}
+.character-modal-content[data-character="Loki"] {
+  --modal-gradient: linear-gradient(135deg, #8B8000, #FFD700);
+  --modal-glow: #8B8000cc;
+}
+.character-modal-content[data-character="Jeff"] {
+  --modal-gradient: linear-gradient(135deg, #00BFFF, #FFD700);
+  --modal-glow: #00BFFFcc;
+}
+.character-modal-content[data-character="Black Widow"] {
+  --modal-gradient: linear-gradient(135deg, #bc1111, #FFD700);
+  --modal-glow: #bc1111cc;
+}
+.character-modal-content[data-character="Moon Knight"] {
+  --modal-gradient: linear-gradient(135deg, #959595, #FFD700);
+  --modal-glow: #959595cc;
+}
+.character-modal-content[data-character="Iron Man"] {
+  --modal-gradient: linear-gradient(135deg, #f01c00e7, #FFD700);
+  --modal-glow: #f01c00e7;
+}
+.character-modal-content[data-character="Iron Fist"] {
+  --modal-gradient: linear-gradient(135deg, #FFD700, #fff);
+  --modal-glow: #FFD700cc;
+}
+.character-modal-content[data-character="Capitan America"] {
+  --modal-gradient: linear-gradient(135deg, #fff, #FFD700);
+  --modal-glow: #fffcc;
+}
+.character-modal-content[data-character="Hela"] {
+  --modal-gradient: linear-gradient(135deg, #008b5f, #FFD700);
+  --modal-glow: #008b5fcc;
+}
+.character-modal-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+  z-index: 1;
+  color: var(--modal-title, #FFD700);
+  text-shadow: 0 2px 8px #000, 0 1px 0 #FFD700;
+}
+.character-modal-content[data-character="spiderman"] .character-modal-title { color: #e62429; }
+.character-modal-content[data-character="venom"] .character-modal-title { color: #858585; }
+.character-modal-content[data-character="Black Panther"] .character-modal-title { color: #a20eb6; }
+.character-modal-content[data-character="Emma"] .character-modal-title { color: #45cde5; }
+.character-modal-content[data-character="Loki"] .character-modal-title { color: #8B8000; }
+.character-modal-content[data-character="Jeff"] .character-modal-title { color: #00BFFF; }
+.character-modal-content[data-character="Black Widow"] .character-modal-title { color: #bc1111; }
+.character-modal-content[data-character="Moon Knight"] .character-modal-title { color: #959595; }
+.character-modal-content[data-character="Iron Man"] .character-modal-title { color: #f01c00e7; }
+.character-modal-content[data-character="Iron Fist"] .character-modal-title { color: #FFD700; }
+.character-modal-content[data-character="Capitan America"] .character-modal-title { color: #fff; }
+.character-modal-content[data-character="Hela"] .character-modal-title { color: #008b5f; }
+.character-modal-desc {
+  color: #fff;
+  font-size: 1.08rem;
+  margin-bottom: 0;
+  text-shadow: 0 2px 8px #000;
+}
+.character-modal-btn {
+  background: var(--modal-title, #FFD700);
+  color: #111;
+  font-weight: bold;
+  border-radius: 2rem;
+  padding: 0.5rem 2.2rem;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  border: none;
+  box-shadow: 0 2px 8px #FFD700cc;
+  transition: background 0.2s, color 0.2s;
+}
+.character-modal-btn:hover {
+  background: #303040;
+  color: #FFD700;
+}
+@keyframes modalPopIn {
+  0% { transform: scale(0.7) rotate(-8deg); opacity: 0; }
+  60% { transform: scale(1.1) rotate(2deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}
+/* Cosmetics modals */
+.character-modal-content[data-cosmetic="spiderman"] {
+  --modal-gradient: linear-gradient(135deg, #e62429, #FFD700);
+  --modal-glow: #e62429cc;
+}
+.character-modal-content[data-cosmetic="venom"] {
+  --modal-gradient: linear-gradient(135deg, #858585, #FFD700);
+  --modal-glow: #222cc;
+}
+.character-modal-content[data-cosmetic="blackpanther"] {
+  --modal-gradient: linear-gradient(135deg, #a20eb6, #FFD700);
+  --modal-glow: #a20eb6cc;
+}
+.character-modal-content[data-cosmetic="Emma"] {
+  --modal-gradient: linear-gradient(135deg, #45cde5, #FFD700);
+  --modal-glow: #45cde5cc;
+}
+.character-modal-content[data-cosmetic="Loki"] {
+  --modal-gradient: linear-gradient(135deg, #8B8000, #FFD700);
+  --modal-glow: #8B8000cc;
+}
+.character-modal-content[data-cosmetic="Jeff"] {
+  --modal-gradient: linear-gradient(135deg, #00BFFF, #FFD700);
+  --modal-glow: #00BFFFcc;
+}
+.character-modal-content[data-cosmetic="Black Widow"] {
+  --modal-gradient: linear-gradient(135deg, #bc1111, #FFD700);
+  --modal-glow: #bc1111cc;
+}
+.character-modal-content[data-cosmetic="Moon Knight"] {
+  --modal-gradient: linear-gradient(135deg, #959595, #FFD700);
+  --modal-glow: #959595cc;
+}
+.character-modal-content[data-cosmetic="Iron Man"] {
+  --modal-gradient: linear-gradient(135deg, #f01c00e7, #FFD700);
+  --modal-glow: #f01c00e7;
+}
+.character-modal-content[data-cosmetic="Iron Fist"] {
+  --modal-gradient: linear-gradient(135deg, #FFD700, #fff);
+  --modal-glow: #FFD700cc;
+}
+.character-modal-content[data-cosmetic="Capitan America"] {
+  --modal-gradient: linear-gradient(135deg, #fff, #FFD700);
+  --modal-glow: #fffcc;
+}
+.character-modal-content[data-cosmetic="Hela"] {
+  --modal-gradient: linear-gradient(135deg, #008b5f, #FFD700);
+  --modal-glow: #008b5fcc;
+}
+/* ... cosmetics... */
+.character-modal-content[data-cosmetic="spiderman"] .character-modal-title { color: #e62429; }
+.character-modal-content[data-cosmetic="venom"] .character-modal-title { color: #858585; }
+.character-modal-content[data-cosmetic="blackpanther"] .character-modal-title { color: #a20eb6; }
+.character-modal-content[data-cosmetic="Emma"] .character-modal-title { color: #45cde5; }
+.character-modal-content[data-cosmetic="Loki"] .character-modal-title { color: #8B8000; }
+.character-modal-content[data-cosmetic="Jeff"] .character-modal-title { color: #00BFFF; }
+.character-modal-content[data-cosmetic="Black Widow"] .character-modal-title { color: #bc1111; }
+.character-modal-content[data-cosmetic="Moon Knight"] .character-modal-title { color: #959595; }
+.character-modal-content[data-cosmetic="Iron Man"] .character-modal-title { color: #f01c00e7; }
+.character-modal-content[data-cosmetic="Iron Fist"] .character-modal-title { color: #FFD700; }
+.character-modal-content[data-cosmetic="Capitan America"] .character-modal-title { color: #fff; }
+.character-modal-content[data-cosmetic="Hela"] .character-modal-title { color: #008b5f; }
+/* end cosmetic */
+
+/* Modo oscuro mejorado */
+body.dark-mode {
+  background: #23232b !important;
+  color: #FFD700 !important;
+}
+body.dark-mode .navbar,
+body.dark-mode .offcanvas,
+body.dark-mode .navbar * {
+  background: #181820 !important;
+  color: #FFD700 !important;
+}
+body.dark-mode .navbar .nav-link,
+body.dark-mode .navbar-brand {
+  color: #FFD700 !important;
+}
+body.dark-mode .btn-login {
+  background: #FFD700 !important;
+  color: #181820 !important;
+  border: none !important;
+}
+body.dark-mode .btn-login:hover {
+  background: #fff !important;
+  color: #FFD700 !important;
+}
+/* No aplicar filtros a los gifs */
+img, .card img, .modal img {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+}
+img.gif-marvel {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+}
+/* Blog bonito y modo oscuro */
+.blog-section {
+  background: #bababa;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 24px #FFD70033;
+  margin-bottom: 2rem;
+}
+.blog-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  color: #e62429;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #FFD70033;
+}
+.blog-form .form-control {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+}
+.blog-btn {
+  border-radius: 2rem;
+  font-weight: bold;
+  background: #FFD700;
+  color: #181820;
+  border: none;
+}
+.blog-posts .card {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  margin-bottom: 1rem;
+  background: #fff;
+  color: #181820;
+  box-shadow: 0 2px 8px #FFD70022;
+}
+body.dark-mode .blog-section {
+  background: #23232b;
+  color: #FFD700;
+  box-shadow: 0 0 24px #FFD70055;
+}
+body.dark-mode .blog-title {
+  color: #FFD700;
+  text-shadow: 0 2px 8px #e62429;
+}
+body.dark-mode .blog-form .form-control {
+  background: #181820;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+}
+body.dark-mode .blog-btn {
+  background: #FFD700;
+  color: #181820;
+}
+body.dark-mode .blog-posts .card {
+  background: #181820;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  box-shadow: 0 2px 8px #FFD70055;
+}
+/* MiniPaint bonito y modo oscuro */
+.minipaint-section {
+  background: #bababa;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 24px #FFD70033;
+  margin-bottom: 2rem;
+}
+.minipaint-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  color: #e62429;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #FFD70033;
+}
+.minipaint-controls label {
+  font-weight: bold;
+  color: #e62429;
+}
+.minipaint-canvas {
+  border: 2.5px solid #FFD700;
+  border-radius: 1rem;
+  background: #fff;
+  cursor: crosshair;
+  box-shadow: 0 2px 8px #FFD70022;
+  margin-top: 1rem;
+}
+body.dark-mode .minipaint-section {
+  background: #23232b;
+  color: #FFD700;
+  box-shadow: 0 0 24px #FFD70055;
+}
+body.dark-mode .minipaint-title {
+  color: #FFD700;
+  text-shadow: 0 2px 8px #e62429;
+}
+body.dark-mode .minipaint-controls label {
+  color: #FFD700;
+}
+body.dark-mode .minipaint-canvas {
+  background: #181820;
+  border: 2.5px solid #FFD700;
+  box-shadow: 0 2px 8px #FFD70055;
+}
+/* Blog igual que contacto */
+.blog-section .card-custom {
+  background: rgba(20,20,40,0.92);
+  border: 2.5px solid #e62429;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 16px #e62429cc;
+}
+.blog-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #e62429, 0 1px 0 #000;
+  border-left: 8px solid #e62429;
+  padding-left: 18px;
+  margin-bottom: 18px;
+}
+.blog-form .form-control, #blogContent {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  background: #fff;
+  color: #181820;
+  transition: background 0.3s, color 0.3s;
+}
+body.dark-mode .blog-form .form-control,
+body.dark-mode #blogContent {
+  background: #FFD700;
+  color: #181820;
+}
+.blog-btn {
+  border-radius: 2rem;
+  font-weight: bold;
+  background: #FFD700;
+  color: #181820;
+  border: none;
+}
+.blog-posts .card {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  margin-bottom: 1rem;
+  background: #fff;
+  color: #181820;
+  box-shadow: 0 2px 8px #FFD70022;
+}
+body.dark-mode .blog-posts .card {
+  background: #181820;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  box-shadow: 0 2px 8px #FFD70055;
+}
+/* Blog igual que MiniPaint, título cambia de color */
+.blog-section {
+  background: #bababa;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 24px #FFD70033;
+  margin-bottom: 2rem;
+}
+.blog-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  color: #e62429;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #FFD70033;
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+body.dark-mode .blog-title {
+  color: #FFD700;
+  text-shadow: 0 2px 8px #e62429;
+}
+.blog-form .form-control, #blogContent {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  background: #fff;
+  color: #181820;
+  transition: background 0.3s, color 0.3s;
+}
+body.dark-mode .blog-form .form-control,
+body.dark-mode #blogContent {
+  background: #FFD700;
+  color: #181820;
+}
+.blog-btn {
+  border-radius: 2rem;
+  font-weight: bold;
+  background: #FFD700;
+  color: #181820;
+  border: none;
+}
+.blog-posts .card {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  margin-bottom: 1rem;
+  background: #fff;
+  color: #181820;
+  box-shadow: 0 2px 8px #FFD70022;
+}
+body.dark-mode .blog-section {
+  background: #23232b;
+  color: #FFD700;
+  box-shadow: 0 0 24px #FFD70055;
+}
+body.dark-mode .blog-posts .card {
+  background: #181820;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  box-shadow: 0 2px 8px #FFD70055;
+}
+.btn-darkmode-icon img {
+  filter: drop-shadow(0 0 6px #FFD70055);
+}
+body.dark-mode .btn-darkmode-icon img {
+  filter: drop-shadow(0 0 12px #FFD700cc);
+  transform: rotate(-30deg) scale(1.15);
+}
+.btn-darkmode-icon:active img {
+  transform: scale(1.25) rotate(-15deg);
+}
+/* Modals Login/Registro estilo personaje */
+.characterL-modal-content {
+  background: rgba(20, 20, 40, 0.97);
+  border-radius: 1.5rem;
+  box-shadow: 0 0 32px 0 #e62429cc, 0 0 0 8px #e6242922;
+  border: 2.5px solid #e62429;
+  padding: 0;
+}
+.characterL-modal-title {
+  font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #FFD700;
+  text-shadow: 0 2px 8px #e62429, 0 1px 0 #FFD700;
+}
+.login-input, .characterL-modal-content .form-control {
+  border-radius: 1rem;
+  border: 2px solid #FFD700;
+  background: #fff;
+  color: #181820;
+  transition: background 0.3s, color 0.3s;
+}
+body.dark-mode .login-input,
+body.dark-mode .characterL-modal-content .form-control {
+  background: #FFD700;
+  color: #181820;
+}
+.characterL-modal-btn {
+  background: #FFD700;
+  color: #181820;
+  font-weight: bold;
+  border-radius: 2rem;
+  padding: 0.5rem 2.2rem;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  border: none;
+  box-shadow: 0 2px 8px #FFD700cc;
+  transition: background 0.2s, color 0.2s;
+}
+.characterL-modal-btn:hover {
+  background: #fff;
+  color: #FFD700;
+}
